@@ -1,0 +1,5 @@
+numpy>=2.0
+scipy>=1.13
+soundfile>=0.13
+pyroomacoustics>=0.8
+pyworld>=0.3.5
